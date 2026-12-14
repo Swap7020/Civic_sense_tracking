@@ -110,7 +110,7 @@ const Login = () => {
         <div className="auth-illustration">
           <div className="illustration-content">
             <span className="illustration-emoji">🏛️</span>
-            <h2>Complaint Management System</h2>
+            <h2>Civic Sense Tracking and Reporting</h2>
             <p>Report, Track, and Resolve civic issues efficiently</p>
           </div>
         </div>

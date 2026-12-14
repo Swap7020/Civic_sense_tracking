@@ -1,6 +1,6 @@
-# Complaint Management System - Frontend
+# Civic Sense Tracking and Reporting - Frontend
 
-React-based frontend for the AI-Powered Complaint Management System.
+React-based frontend for the AI-Powered Civic Sense Tracking and Reporting System.
 
 ## Features
 

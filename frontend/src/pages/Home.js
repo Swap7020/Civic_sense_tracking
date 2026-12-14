@@ -57,7 +57,7 @@ const Home = () => {
         <div className="container">
           <div className="hero-content">
             <h1 className="hero-title">
-              AI-Powered Complaint Management System
+              AI-Powered Civic Sense Tracking and Reporting
             </h1>
             <p className="hero-subtitle">
               Report civic issues, track progress, and help build a better community
@@ -195,7 +195,7 @@ const Home = () => {
         <div className="container">
           <div className="footer-content">
             <div className="footer-section">
-              <h4>Complaint Management System</h4>
+              <h4>Civic Sense Tracking and Reporting</h4>
               <p>AI-powered civic issue reporting and resolution</p>
             </div>
             <div className="footer-section">
@@ -211,7 +211,7 @@ const Home = () => {
             </div>
           </div>
           <div className="footer-bottom">
-            <p>&copy; 2024 Complaint Management System. All rights reserved.</p>
+            <p>&copy; 2024 Civic Sense Tracking and Reporting. All rights reserved.</p>
           </div>
         </div>
       </footer>

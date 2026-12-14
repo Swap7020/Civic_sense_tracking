@@ -1,6 +1,6 @@
-# Complaint Management System
+# Civic Sense Tracking and Reporting
 
-AI-Powered Complaint Management System with Multi-Role Support (Admin, Citizen, Worker)
+AI-Powered Civic Sense Tracking and Reporting System with Multi-Role Support (Admin, Citizen, Worker)
 
 ## Features
 

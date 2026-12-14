@@ -52,7 +52,7 @@ const Navbar = () => {
         <div className="navbar-content">
           <Link to="/" className="navbar-brand">
             <span className="brand-icon">🏛️</span>
-            <span className="brand-text">Complaint System</span>
+            <span className="brand-text">Civic Sense</span>
           </Link>
 
           <div className="navbar-links">

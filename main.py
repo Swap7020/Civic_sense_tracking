@@ -12,8 +12,8 @@ Base.metadata.create_all(bind=engine)
 
 # Create FastAPI app
 app = FastAPI(
-    title="Complaint Management System",
-    description="AI-Powered Complaint Management System with Multi-Role Support",
+    title="Civic Sense Tracking and Reporting",
+    description="AI-Powered Civic Sense Tracking and Reporting System with Multi-Role Support",
     version="1.0.0"
 )
 
@@ -44,7 +44,7 @@ app.include_router(notifications.router)
 def read_root():
     """API Root endpoint"""
     return {
-        "message": "Welcome to Complaint Management System API",
+        "message": "Welcome to Civic Sense Tracking and Reporting API",
         "version": "1.0.0",
         "docs": "/docs",
         "redoc": "/redoc"
